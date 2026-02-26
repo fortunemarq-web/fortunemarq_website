@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FortuneMarq | Digital Marketing Agency in Hubli - Web Design, SEO, Google Ads</title>
+    <meta name="description" content="FortuneMarq is a leading digital marketing agency in Hubli offering Web Design, SEO, Google Ads, Meta Ads, and CRM solutions. Marketing that pays you back.">
+    <meta name="keywords" content="digital marketing, web design, SEO, Google Ads, Meta Ads, CRM, Hubli, Karnataka, digital agency, online marketing, social media marketing, local SEO">
+    <meta name="author" content="FortuneMarq">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://fortunemarq.com/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fortunemarq.com/">
+    <meta property="og:title" content="FortuneMarq - Digital Marketing Agency">
+    <meta property="og:description" content="We help businesses grow through Web Design, SEO, Google Ads, Meta Ads, and CRM solutions.">
+    <meta property="og:image" content="https://fortunemarq.com/assets/images/FORTUNEMARQ-LOGO.webp">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://fortunemarq.com/">
+    <meta name="twitter:title" content="FortuneMarq - Digital Marketing Agency">
+    <meta name="twitter:description" content="Web Design, SEO, Google Ads, Meta Ads, and CRM solutions in Hubli.">
+    <meta name="twitter:image" content="https://fortunemarq.com/assets/images/FORTUNEMARQ-LOGO.webp">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="assets/images/FORTUNEMARQ-LOGO.webp">
+    <link rel="apple-touch-icon" href="assets/images/FORTUNEMARQ-LOGO.webp">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "FortuneMarq",
+      "url": "https://fortunemarq.com",
+      "logo": "https://fortunemarq.com/assets/images/FORTUNEMARQ-LOGO.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Galaxy Mall First Floor Shop No. 43, J.C Nagar",
+        "addressLocality": "Hubli",
+        "postalCode": "580020",
+        "addressCountry": "IN"
+      },
+      "contactPoint": [{
+        "@type": "ContactPoint",
+        "telephone": "+91-9353082656",
+        "contactType": "customer service",
+        "email": "contact@fortunemarq.com"
+      }],
+      "sameAs": [
+        "https://www.linkedin.com/company/fortunemarq/",
+        "https://www.instagram.com/fortunemarq"
+      ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="preload" href="assets/fonts/degarism-alliance-no1-light.otf" as="font" type="font/otf" crossorigin>
+    <link rel="preload" href="assets/fonts/degarism-alliance-no2-light.otf" as="font" type="font/otf" crossorigin>
+    
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1547658719-da2b51169166?q=60&w=800&auto=format&fit=crop" fetchpriority="high">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=60&w=800&auto=format&fit=crop" fetchpriority="high">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?q=60&w=800&auto=format&fit=crop" fetchpriority="high">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1552664730-d307ca884978?q=60&w=800&auto=format&fit=crop" fetchpriority="high">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://unpkg.com/split-type" defer></script>
+    <script src="https://unpkg.com/lenis@1.0.45/dist/lenis.min.js"></script> 
+    
+    <script src="script.js" defer></script>
+</head>
+<body class="is-loading">
+
+    <div class="preloader" id="preloader">
+        <div class="preloader-bg"></div>
+        <div class="preloader-grid"></div>
+        <div class="preloader-scanline"></div>
+        
+        <div class="preloader-content">
+            <div class="preloader-icon-wrap">
+                <div class="preloader-frame">
+                    <div class="frame-corner frame-tl"></div>
+                    <div class="frame-corner frame-tr"></div>
+                    <div class="frame-corner frame-bl"></div>
+                    <div class="frame-corner frame-br"></div>
+                </div>
+                
+                <div class="preloader-icon">
+                    <div class="icon-ring ring-1"></div>
+                    <div class="icon-ring ring-2"></div>
+                    <div class="icon-ring ring-3"></div>
+                    <div class="icon-core"></div>
+                </div>
+            </div>
+            
+            <div class="preloader-brand">
+                <span class="brand-letter">F</span>
+                <span class="brand-letter">O</span>
+                <span class="brand-letter">R</span>
+                <span class="brand-letter">T</span>
+                <span class="brand-letter">U</span>
+                <span class="brand-letter">N</span>
+                <span class="brand-letter">E</span>
+                <span class="brand-letter">M</span>
+                <span class="brand-letter">A</span>
+                <span class="brand-letter">R</span>
+                <span class="brand-letter">Q</span>
+            </div>
+            
+            <div class="preloader-progress">
+                <div class="progress-track">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <div class="progress-stats">
+                    <span class="progress-label">INITIALIZING</span>
+                    <span class="progress-percent" id="progress-percent">0%</span>
+                </div>
+            </div>
+            
+            <div class="preloader-status">
+                <span class="status-dot"></span>
+                <span class="status-text" id="status-text">LOADING ASSETS</span>
+            </div>
+        </div>
+        
+        <div class="preloader-lines">
+            <div class="h-line h-line-1"></div>
+            <div class="h-line h-line-2"></div>
+            <div class="v-line v-line-1"></div>
+            <div class="v-line v-line-2"></div>
+        </div>
+    </div>
+
+    <div class="global-noise"></div>
+
+    <header class="fmq-header">
+        <a href="/" class="header-logo">
+            <img src="assets/images/FORTUNEMARQ-LOGO.webp" alt="FortuneMarq" class="logo-img">
+        </a>
+        
+        <div class="header-menu-chip">
+            <nav class="header-nav">
+                <a href="/">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="#featured-projects">Work</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <a href="contact.html" class="header-cta">Let's Talk</a>
+
+            <button class="header-toggle" aria-label="Menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-menu">
+        <div class="mm-bg">
+            <div class="mm-aurora"></div>
+            <div class="mm-grid"></div>
+            <div class="mm-noise"></div>
+        </div>
+        <div class="mm-content">
+            <nav class="mobile-nav">
+                <a href="/" class="m-link"><span class="m-link-num">01</span><span class="m-link-text">Home</span></a>
+                <a href="about.html" class="m-link"><span class="m-link-num">02</span><span class="m-link-text">About</span></a>
+                <a href="services.html" class="m-link"><span class="m-link-num">03</span><span class="m-link-text">Services</span></a>
+                <a href="#featured-projects" class="m-link"><span class="m-link-num">04</span><span class="m-link-text">Work</span></a>
+                <a href="contact.html" class="m-link"><span class="m-link-num">05</span><span class="m-link-text">Contact</span></a>
+            </nav>
+            <div class="mm-footer">
+                <div class="mm-socials">
+                    <a href="https://www.linkedin.com/company/fortunemarq/" class="mm-social" target="_blank" rel="noopener noreferrer">Li</a>
+                    <a href="https://www.instagram.com/fortunemarq" class="mm-social" target="_blank" rel="noopener noreferrer">Ig</a>
+                    <a href="#" class="mm-social">Tw</a>
+                </div>
+                <div class="mm-cta">
+                    <span class="mm-cta-label">Ready to grow?</span>
+                    <a href="contact.html" class="mm-cta-btn">Let's Talk →</a>
+                </div>
+            </div>
+        </div>
+        <div class="mm-decor">
+            <div class="mm-line mm-line-1"></div>
+            <div class="mm-line mm-line-2"></div>
+            <div class="mm-corner mm-corner-tl"></div>
+            <div class="mm-corner mm-corner-br"></div>
+        </div>
+    </div>
+
+    <main>
+        <section id="fmq-home-vision">
+            <div class="vh-aurora-1"></div>
+            <div class="vh-aurora-2"></div>
+            <div class="vh-noise"></div>
+            <div class="vh-grid"></div>
+
+            <div class="vh-container">
+                <div class="vh-content">
+                    <div class="vh-badge">
+                        <span class="badge-icon">●</span>
+                        <span class="badge-txt">ONE NICHE. ONE MARKET. NO COMPROMISE.</span>
+                    </div>
+                    
+                    <h1 class="vh-title">
+                        Compete With <br>
+                        <span class="italic-accent">Industry Giants.</span>
+                    </h1>
+                    
+                    <div class="vh-body">
+                        <div class="vh-line"></div>
+                        <p class="vh-desc">
+                            We create a <span class="txt-white">level playing field</span> for ambitious businesses. 
+                            By leveraging smart strategy over raw budget, we empower you to rise above limitations 
+                            and not just survive, but lead.
+                        </p>
+                    </div>
+                    
+                    <div class="vh-actions">
+                        <a href="#contact" class="vh-btn-main">
+                            <span class="btn-bg"></span>
+                            <span class="btn-content">
+                                <span class="btn-text">Start Your Growth Investment</span>
+                                <span class="btn-icon">→</span>
+                            </span>
+                            <span class="btn-shine"></span>
+                        </a>
+                        <a href="#featured-projects" class="vh-btn-sub">
+                            <span class="sub-text">See How We Win</span>
+                            <span class="sub-line"></span>
+                        </a>
+                    </div>
+
+                    <div class="vh-trust">
+                        <span class="trust-label">TRUSTED BY LEADERS IN:</span>
+                        <div class="trust-ticker-mask">
+                            <div class="trust-ticker-wrapper">
+                                <div class="trust-ticker-track">
+                                    <span>E-Commerce</span><span class="sep">•</span>
+                                    <span>SaaS</span><span class="sep">•</span>
+                                    <span>FinTech</span><span class="sep">•</span>
+                                    <span>HealthTech</span><span class="sep">•</span>
+                                    <span>EdTech</span><span class="sep">•</span>
+                                    <span>E-Commerce</span><span class="sep">•</span>
+                                    <span>SaaS</span><span class="sep">•</span>
+                                    <span>FinTech</span><span class="sep">•</span>
+                                    <span>HealthTech</span><span class="sep">•</span>
+                                    <span>EdTech</span><span class="sep">•</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vh-visual">
+                    <div class="sphere-scene" id="sphere-scene">
+                        <div class="globe-wrap">
+                            <div class="ring v-ring r1"></div><div class="ring v-ring r2"></div>
+                            <div class="ring v-ring r3"></div><div class="ring v-ring r4"></div>
+                            <div class="ring h-ring r5"></div><div class="ring h-ring r6"></div>
+                            <div class="ring h-ring r7"></div>
+                            <div class="globe-core"></div>
+                            <div class="satellite-orbit"><div class="satellite"></div></div>
+                        </div>
+                    </div>
+                    <div class="visual-cap">HUB OF STRATEGIC DOMINANCE</div>
+                </div>
+            </div>
+            
+            <div class="vh-scroll">
+                <span class="scroll-txt">DISCOVER THE DIFFERENCE</span>
+                <div class="scroll-track"><div class="scroll-pill"></div></div>
+            </div>
+        </section>
+
+        <section id="fmq-mission" class="mp-section">
+            <div class="mp-aurora-1"></div>
+            <div class="mp-aurora-2"></div>
+            <div class="mp-noise"></div>
+            <div class="mp-grid"></div>
+            <div class="mp-container">
+                <h2 class="mp-statement">
+                    Our mission is simple: <span class="txt-accent">Marketing that pays you back.</span> We treat every rupee as an investment, not an expense. Zero jargon. Zero false promises.
+                </h2>
+            </div>
+            <div class="mp-logos-grid">
+                <div class="logo-chip"><img src="assets/images/Google-Partner-logo.webp" alt="Google Partner" class="mp-logo"></div>
+                <div class="logo-chip"><img src="assets/images/meta-business-partner-logo.webp" alt="Meta Business Partner" class="mp-logo"></div>
+                <div class="logo-chip"><img src="assets/images/shopify-partner-logo.webp" alt="Shopify Partner" class="mp-logo"></div>
+                <div class="logo-chip"><img src="assets/images/hubspot-solutions.webp" alt="Hubspot Solutions" class="mp-logo"></div>
+                <div class="logo-chip"><img src="assets/images/semrush.webp" alt="Semrush" class="mp-logo mp-logo-semrush"></div>
+                <div class="logo-chip"><img src="assets/images/linkedin-partner.webp" alt="LinkedIn Partner" class="mp-logo"></div>
+                <div class="logo-chip"><img src="assets/images/GA-certified.webp" alt="GA Certified" class="mp-logo"></div>
+                <div class="logo-chip"><img src="assets/images/google-tag.webp" alt="Google Tag" class="mp-logo"></div>
+            </div>
+        </section>
+
+        <section id="fmq-about" class="about-section">
+            <div class="about-aurora-1"></div>
+            <div class="about-noise"></div>
+            <div class="about-bg-grid"></div>
+            <div class="about-container">
+                <div class="about-grid">
+                    <div class="about-col">
+                        <span class="about-label">01 // CORE BELIEF</span>
+                        <h3 class="about-head" data-reveal="lines">Strategy Over <span class="italic-accent">Budget.</span></h3>
+                        <p class="about-desc">
+                            Strategic storytelling and positioning can outperform raw spending power. 
+                            We don't just buy ads; we buy attention through precision and perception.
+                        </p>
+                    </div>
+                    <div class="about-col">
+                        <span class="about-label">02 // OUR PROMISE</span>
+                        <h3 class="about-head" data-reveal="lines">Education & <span class="italic-accent">Exclusivity.</span></h3>
+                        <p class="about-desc">
+                            We educate while we execute so you understand your growth. Plus, we commit to 
+                            <strong>Market Exclusivity</strong>—we will never work with your direct competitors.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="stats-minimal">
+                    <div class="stat-item">
+                        <h4 class="stat-num" data-target="50">0</h4>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">Websites Launched</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4 class="stat-num" data-target="4">0</h4>
+                        <span class="stat-suffix">X</span>
+                        <span class="stat-label">Avg. ROAS Delivered</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4 class="stat-num" data-target="12">0</h4>
+                        <span class="stat-suffix">M+</span>
+                        <span class="stat-label">Ad Spend Managed</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4 class="stat-num" data-target="97">0</h4>
+                        <span class="stat-suffix">%</span>
+                        <span class="stat-label">Client Retention</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="capabilities" class="sp-horiz-section">
+            <div class="sp-horiz-track">
+                <!-- Intro Panel -->
+                <div class="sp-horiz-panel intro-panel">
+                    <h2 class="sp-horiz-head">Core <br> <span class="txt-stroke">Offerings</span></h2>
+                    <p class="sp-horiz-sub">Drag or scroll to explore our ecosystem.</p>
+                    <div class="sp-arrow-icon">→</div>
+                </div>
+
+                <!-- Card 1: Web Dev -->
+                <div class="sp-horiz-panel">
+                    <div class="sp-card">
+                        <div class="sp-card-num">01</div>
+                        <div class="sp-card-visual">
+                            <img src="assets/images/website.webp" alt="Web Dev" class="sp-card-img">
+                            <div class="sp-card-overlay"></div>
+                        </div>
+                        <div class="sp-card-content">
+                            <h3>Web & <br>Development</h3>
+                            <ul class="sp-card-list">
+                                <li>Custom UI/UX</li>
+                                <li>E-Commerce (Shopify/Woo)</li>
+                                <li>WebGL & 3D Experiences</li>
+                                <li>Speed Optimization</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Performance Marketing -->
+                <div class="sp-horiz-panel">
+                    <div class="sp-card">
+                        <div class="sp-card-num">02</div>
+                        <div class="sp-card-visual">
+                            <img src="assets/images/performance.webp" alt="Marketing" class="sp-card-img">
+                            <div class="sp-card-overlay"></div>
+                        </div>
+                        <div class="sp-card-content">
+                            <h3>Performance <br>Marketing</h3>
+                            <ul class="sp-card-list">
+                                <li>Google Ads (PPC)</li>
+                                <li>Meta / Instagram Ads</li>
+                                <li>Retargeting Campaigns</li>
+                                <li>A/B Testing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: SEO -->
+                <div class="sp-horiz-panel">
+                    <div class="sp-card">
+                        <div class="sp-card-num">03</div>
+                        <div class="sp-card-visual">
+                            <img src="assets/images/seo.webp" alt="SEO" class="sp-card-img">
+                            <div class="sp-card-overlay"></div>
+                        </div>
+                        <div class="sp-card-content">
+                            <h3>SEO & <br>Content</h3>
+                            <ul class="sp-card-list">
+                                <li>Technical Audits</li>
+                                <li>On-Page Optimization</li>
+                                <li>Link Building</li>
+                                <li>Content Strategy</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Automations -->
+                <div class="sp-horiz-panel">
+                    <div class="sp-card">
+                        <div class="sp-card-num">04</div>
+                        <div class="sp-card-visual">
+                            <img src="assets/images/crm.webp" alt="Automations" class="sp-card-img">
+                            <div class="sp-card-overlay"></div>
+                        </div>
+                        <div class="sp-card-content">
+                            <h3>CRM & <br>Automations</h3>
+                            <ul class="sp-card-list">
+                                <li>HubSpot Implementation</li>
+                                <li>Email Flows (Klaviyo)</li>
+                                <li>Lead Scoring</li>
+                                <li>Sales Pipelines</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="capabilities-mobile" class="fm-mobile-stack-section">
+            <div class="fm-mobile-intro">
+                <h2 class="sp-horiz-head">Core <br> <span class="txt-stroke">Offerings</span></h2>
+                <p class="sp-horiz-sub">Scroll to explore services.</p>
+            </div>
+            <div class="fm-stack-wrapper">
+                <div class="fm-stack-card">
+                    <div class="sp-card-num">01</div>
+                    <div class="sp-card-visual">
+                        <img src="assets/images/website.webp" alt="Web Dev" class="sp-card-img">
+                        <div class="sp-card-overlay"></div>
+                    </div>
+                    <div class="sp-card-content">
+                        <h3>Web & Development</h3>
+                        <ul class="sp-card-list">
+                            <li>Custom UI/UX</li>
+                            <li>E-Commerce</li>
+                            <li>WebGL & 3D Experiences</li>
+                            <li>Speed Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="fm-stack-card">
+                    <div class="sp-card-num">02</div>
+                    <div class="sp-card-visual">
+                        <img src="assets/images/performance.webp" alt="Marketing" class="sp-card-img">
+                        <div class="sp-card-overlay"></div>
+                    </div>
+                    <div class="sp-card-content">
+                        <h3>Performance Marketing</h3>
+                        <ul class="sp-card-list">
+                            <li>Google Ads (PPC)</li>
+                            <li>Meta / Instagram Ads</li>
+                            <li>Retargeting Campaigns</li>
+                            <li>A/B Testing</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="fm-stack-card">
+                    <div class="sp-card-num">03</div>
+                    <div class="sp-card-visual">
+                        <img src="assets/images/seo.webp" alt="SEO" class="sp-card-img">
+                        <div class="sp-card-overlay"></div>
+                    </div>
+                    <div class="sp-card-content">
+                        <h3>SEO & Content</h3>
+                        <ul class="sp-card-list">
+                            <li>Technical Audits</li>
+                            <li>On-Page Optimization</li>
+                            <li>Link Building</li>
+                            <li>Content Strategy</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="fm-stack-card">
+                    <div class="sp-card-num">04</div>
+                    <div class="sp-card-visual">
+                        <img src="assets/images/crm.webp" alt="Automations" class="sp-card-img">
+                        <div class="sp-card-overlay"></div>
+                    </div>
+                    <div class="sp-card-content">
+                        <h3>CRM & Automations</h3>
+                        <ul class="sp-card-list">
+                            <li>HubSpot Implementation</li>
+                            <li>Email Flows (Klaviyo)</li>
+                            <li>Lead Scoring</li>
+                            <li>Sales Pipelines</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="fp-sec" id="featured-projects" aria-labelledby="fpTitle">
+            <div class="fp-aurora-1"></div>
+            <div class="fp-noise"></div>
+            <div class="fp-bg-grid"></div>
+            <header class="fp-head">
+                <h2 id="fpTitle" class="fp-title">Featured <span>Projects</span></h2>
+                <p class="fp-sub">Minimal, premium builds engineered for speed, UX and measurable growth.</p>
+            </header>
+            <div class="fp-grid fp-grid--2">
+                <article class="fp-card fp-card--hero">
+                    <div class="fp-meta"><span class="fp-cat"><i class="fp-sq" aria-hidden="true"></i> Gym</span><span class="fp-date">05/31/24</span></div>
+                    <h3 class="fp-name">Gym Website</h3><p class="fp-tag">Web design &amp; development</p>
+                    <a class="fp-media" href="#"><video class="fp-video" autoplay preload="auto" playsinline muted loop><source src="assets/videos/screen-capture-2.webm" type="video/webm"/></video></a>
+                </article>
+                <article class="fp-card fp-card--hero">
+                    <div class="fp-meta"><span class="fp-cat"><i class="fp-sq" aria-hidden="true"></i> Restaurant</span><span class="fp-date">08/08/24</span></div>
+                    <h3 class="fp-name">Restaurant</h3><p class="fp-tag">Web design &amp; development</p>
+                    <a class="fp-media" href="#"><video class="fp-video" autoplay preload="auto" playsinline muted loop><source src="assets/videos/ronin.webm" type="video/webm"/></video></a>
+                </article>
+            </div>
+            <div class="fp-grid fp-grid--3">
+                <article class="fp-card">
+                    <div class="fp-meta"><span class="fp-cat"><i class="fp-sq" aria-hidden="true"></i> Agriculture</span><span class="fp-date">06/20/24</span></div>
+                    <h3 class="fp-name">Real Estate</h3><p class="fp-tag">Website design</p>
+                    <a class="fp-media" href="#"><video class="fp-video" autoplay preload="auto" playsinline muted loop><source src="assets/videos/screen-capture-1.webm" type="video/webm"/></video></a>
+                </article>
+                <article class="fp-card">
+                    <div class="fp-meta"><span class="fp-cat"><i class="fp-sq" aria-hidden="true"></i> Food</span><span class="fp-date">07/13/24</span></div>
+                    <h3 class="fp-name">Interior Fitout</h3><p class="fp-tag">Web design &amp; development</p>
+                    <a class="fp-media" href="#"><video class="fp-video" autoplay preload="auto" playsinline muted loop><source src="assets/videos/fitout.webm" type="video/webm"/></video></a>
+                </article>
+                <article class="fp-card">
+                    <div class="fp-meta"><span class="fp-cat"><i class="fp-sq" aria-hidden="true"></i> Hospitality</span><span class="fp-date">09/01/24</span></div>
+                    <h3 class="fp-name">Event Planner</h3><p class="fp-tag">Web design &amp; development</p>
+                    <a class="fp-media" href="#"><video class="fp-video" autoplay preload="auto" playsinline muted loop><source src="assets/videos/eraaya.webm" type="video/webm"/></video></a>
+                </article>
+            </div>
+            <div class="fp-cta-row">
+                <a href="/projects" class="fp-cta">View all projects &rarr;</a>
+            </div>
+        </section>
+
+        <section id="fmq-results" class="res-section">
+            <div class="res-aurora-1"></div>
+            <div class="res-noise"></div>
+            <div class="res-grid"></div>
+            <div class="res-glow-bg"></div>
+            <div class="res-content-wrapper">
+                <div class="res-header">
+                    <span class="res-label">05 // FULL VISIBILITY</span>
+                    <h2 class="res-title" data-reveal="lines">Simplified <span class="italic-accent">Growth.</span></h2>
+                    <div class="res-divider"></div>
+                    <p class="res-sub">We don't hide behind complex spreadsheets. We provide simplified, jargon-free reports showing exactly how your investment is compounding.</p>
+                </div>
+                <div class="res-sticky-viewport">
+                    <div class="res-track">
+                        <div class="res-card" data-image="assets/images/gads.webp" data-title="Google Ads"><div class="res-device-frame"><div class="res-screen"><img src="assets/images/gads.webp" alt="Google Ads" loading="lazy"></div><div class="res-overlay"><span class="res-tag">Google Ads</span><div class="res-stats"><div class="res-stat">ROAS <span class="acc">4.1x</span></div></div></div></div></div>
+                        <div class="res-card" data-image="assets/images/meta.webp" data-title="Meta Ads"><div class="res-device-frame"><div class="res-screen"><img src="assets/images/meta.webp" alt="Meta Ads" loading="lazy"></div><div class="res-overlay"><span class="res-tag">Meta Ads</span><div class="res-stats"><div class="res-stat">Leads <span class="acc">+2.7x</span></div></div></div></div></div>
+                        <div class="res-card" data-image="assets/images/gmb.webp" data-title="Local SEO"><div class="res-device-frame"><div class="res-screen"><img src="assets/images/gmb.webp" alt="Local SEO" loading="lazy"></div><div class="res-overlay"><span class="res-tag">Local SEO</span><div class="res-stats"><div class="res-stat">Organic <span class="acc">+188%</span></div></div></div></div></div>
+                        <div class="res-card" data-image="assets/images/analytics.webp" data-title="Analytics"><div class="res-device-frame"><div class="res-screen"><img src="assets/images/analytics.webp" alt="Analytics" loading="lazy"></div><div class="res-overlay"><span class="res-tag">Analytics</span><div class="res-stats"><div class="res-stat">LTV <span class="acc">+36%</span></div></div></div></div></div>
+                    </div>
+                </div>
+                <div class="res-mobile-progress"><div class="res-bar"></div></div>
+            </div>
+        </section>
+
+        <!-- [NEW] CREATIVE JOURNAL SECTION -->
+        <section id="fmq-creative-journal" class="cj-section">
+            <div class="cj-container">
+                <!-- Left Column: Header & Description -->
+                <div class="cj-content">
+            <div class="cj-header">
+                <span class="cj-label">CREATIVE JOURNAL</span>
+                <h2 class="cj-headline">
+                    Visual <br>
+                    <span class="cj-accent">Expression.</span>
+                </h2>
+                        <p class="cj-description">A curated collection of our visual work, showcasing creativity and attention to detail across diverse projects and industries.</p>
+                    </div>
+            </div>
+                <!-- Right Column: Images -->
+            <div class="cj-pin-wrapper">
+                <!-- Images Container -->
+                <div class="cj-images">
+                    <!-- Image 1 -->
+                    <div class="cj-image-wrap">
+                        <img src="assets/images/scroll-to-reveal-1.webp" alt="Creative Journal 1" class="cj-img" loading="lazy">
+                        <div class="cj-overlay"></div>
+                    </div>
+                    <!-- Image 2 -->
+                    <div class="cj-image-wrap">
+                        <img src="assets/images/scroll-to-reveal-2.webp" alt="Creative Journal 2" class="cj-img" loading="lazy">
+                        <div class="cj-overlay"></div>
+                    </div>
+                    <!-- Image 3 -->
+                    <div class="cj-image-wrap">
+                        <img src="assets/images/scroll-to-reveal-3.webp" alt="Creative Journal 3" class="cj-img" loading="lazy">
+                        <div class="cj-overlay"></div>
+                    </div>
+                    <!-- Image 4 -->
+                    <div class="cj-image-wrap">
+                        <img src="assets/images/scroll-to-reveal-4.webp" alt="Creative Journal 4" class="cj-img" loading="lazy">
+                        <div class="cj-overlay"></div>
+                    </div>
+                    <!-- Image 5 -->
+                    <div class="cj-image-wrap">
+                        <img src="assets/images/scroll-to-reveal-5.webp" alt="Creative Journal 5" class="cj-img" loading="lazy">
+                        <div class="cj-overlay"></div>
+                    </div>
+                    <!-- Image 6 -->
+                    <div class="cj-image-wrap">
+                        <img src="assets/images/bag.webp" alt="Creative Journal 6" class="cj-img" loading="lazy">
+                        <div class="cj-overlay"></div>
+                    </div>
+                    <!-- Image 7 -->
+                    <div class="cj-image-wrap">
+                        <img src="assets/images/cctv.webp" alt="Creative Journal 7" class="cj-img" loading="lazy">
+                        <div class="cj-overlay"></div>
+                    </div>
+                    <!-- Image 8 -->
+                    <div class="cj-image-wrap">
+                        <img src="assets/images/repair.webp" alt="Creative Journal 8" class="cj-img" loading="lazy">
+                        <div class="cj-overlay"></div>
+                    </div>
+                    <!-- Image 9 -->
+                    <div class="cj-image-wrap">
+                        <img src="assets/images/laptop.webp" alt="Creative Journal 9" class="cj-img" loading="lazy">
+                        <div class="cj-overlay"></div>
+                    </div>
+                </div>
+
+                <!-- Scroll Progress -->
+                <div class="cj-progress">
+                    <div class="cj-bar-track">
+                        <div class="cj-bar-fill"></div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section id="fmq-testimonials" class="testi-section">
+            <div class="testi-aurora-1"></div>
+            <div class="testi-noise"></div>
+            <div class="testi-grid"></div>
+            <div class="testi-container">
+                <div class="testi-content">
+                    <span class="testi-label">06 // CLIENT FEEDBACK</span>
+                    <h2 class="testi-title" data-reveal="lines">Trusted by the <br><span class="italic-accent">Ambitious.</span></h2>
+                    <p class="testi-desc">We don't just sign clients; we build partnerships. Here is what happens when you choose to compete with giants.</p>
+                </div>
+                <div class="testi-visual">
+                    <div class="testi-marquee-row">
+                        <div class="testi-track track-left">
+                            <div class="testi-card"><p class="testi-quote">"FortuneMarq didn't just run ads; they restructured our entire revenue model. The ROI speaks for itself."</p><div class="testi-user"><div class="testi-avatar">RK</div><div class="testi-meta"><h4>Rajesh Kumar</h4><span>CEO, FinTech Solutions</span><span class="testi-industry">FinTech</span></div></div></div>
+                            <div class="testi-card"><p class="testi-quote">"Finally, an agency that speaks plain English. No jargon, just results. Our organic traffic tripled."</p><div class="testi-user"><div class="testi-avatar">PS</div><div class="testi-meta"><h4>Priya Sharma</h4><span>Founder, StyleCart</span><span class="testi-industry">E-Commerce</span></div></div></div>
+                            <div class="testi-card"><p class="testi-quote">"FortuneMarq didn't just run ads; they restructured our entire revenue model. The ROI speaks for itself."</p><div class="testi-user"><div class="testi-avatar">RK</div><div class="testi-meta"><h4>Rajesh Kumar</h4><span>CEO, FinTech Solutions</span><span class="testi-industry">FinTech</span></div></div></div>
+                            <div class="testi-card"><p class="testi-quote">"Finally, an agency that speaks plain English. No jargon, just results. Our organic traffic tripled."</p><div class="testi-user"><div class="testi-avatar">PS</div><div class="testi-meta"><h4>Priya Sharma</h4><span>Founder, StyleCart</span><span class="testi-industry">E-Commerce</span></div></div></div>
+                        </div>
+                    </div>
+                    <div class="testi-marquee-row">
+                        <div class="testi-track track-right">
+                            <div class="testi-card"><p class="testi-quote">"The level of transparency is unheard of. I know exactly where every rupee goes. Highly recommended."</p><div class="testi-user"><div class="testi-avatar">AK</div><div class="testi-meta"><h4>Amit Khanna</h4><span>Director, MegaMart Retail</span><span class="testi-industry">Retail</span></div></div></div>
+                            <div class="testi-card"><p class="testi-quote">"We were drowning in bad leads. FortuneMarq fixed our CRM, automated follow-ups, and scaled our sales."</p><div class="testi-user"><div class="testi-avatar">NM</div><div class="testi-meta"><h4>Neha Mehta</h4><span>VP Sales, CloudTech Solutions</span><span class="testi-industry">SaaS</span></div></div></div>
+                            <div class="testi-card"><p class="testi-quote">"The level of transparency is unheard of. I know exactly where every rupee goes. Highly recommended."</p><div class="testi-user"><div class="testi-avatar">AK</div><div class="testi-meta"><h4>Amit Khanna</h4><span>Director, MegaMart Retail</span><span class="testi-industry">Retail</span></div></div></div>
+                            <div class="testi-card"><p class="testi-quote">"We were drowning in bad leads. FortuneMarq fixed our CRM, automated follow-ups, and scaled our sales."</p><div class="testi-user"><div class="testi-avatar">NM</div><div class="testi-meta"><h4>Neha Mehta</h4><span>VP Sales, CloudTech Solutions</span><span class="testi-industry">SaaS</span></div></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="contact-aurora-1"></div>
+            <div class="contact-noise"></div>
+            <div class="contact-grid"></div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <span class="contact-label">07 // GET IN TOUCH</span>
+                    <h2 class="contact-title">Ready to <span class="italic-accent">Dominate?</span></h2>
+                    <p class="contact-desc">
+                        Let's discuss how we can build your revenue engine. <br>
+                        No fluff. No obligation. Just strategy.
+                    </p>
+                    <div class="contact-details">
+                        <a href="mailto:contact@fortunemarq.com" class="contact-link">contact@fortunemarq.com</a>
+                        <a href="mailto:fortunemarq@gmail.com" class="contact-link">fortunemarq@gmail.com</a>
+                        <a href="tel:+919353082656" class="contact-link">9353082656</a>
+                        <p class="contact-addr">Galaxy Mall First Floor Shop No. 43, J.C Nagar, Hubli - 580020</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrap">
+                    <form class="fmq-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Challenge</label>
+                            <textarea id="message" rows="4" placeholder="Tell us about your goals..." required></textarea>
+                        </div>
+                        <button type="submit" class="fmq-submit-btn">
+                            <span>Send Message</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer class="fmq-footer-minimal">
+            <div class="footer-min-container">
+                <div class="footer-min-top">
+                    <div class="footer-min-brand">
+                        <a href="/" class="footer-min-logo-link">
+                            <img src="assets/images/FORTUNEMARQ-LOGO.webp" alt="FortuneMarq" class="footer-min-logo">
+                        </a>
+                    </div>
+                    
+                    <nav class="footer-min-nav" aria-label="Footer navigation">
+                        <a href="/" class="footer-min-link">Home</a>
+                        <a href="about.html" class="footer-min-link">About</a>
+                        <a href="services.html" class="footer-min-link">Services</a>
+                        <a href="/#featured-projects" class="footer-min-link">Work</a>
+                        <a href="contact.html" class="footer-min-link">Contact</a>
+                    </nav>
+                    
+                    <div class="footer-min-right">
+                        <div class="footer-min-contact">
+                            <a href="mailto:contact@fortunemarq.com" class="footer-min-contact-link">contact@fortunemarq.com</a>
+                        </div>
+                        <div class="footer-min-socials">
+                            <a href="https://www.linkedin.com/company/fortunemarq/" class="footer-min-social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" fill="currentColor"/>
+                                </svg>
+                                <span class="sr-only">LinkedIn</span>
+                            </a>
+                            <a href="https://www.instagram.com/fortunemarq" class="footer-min-social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" fill="currentColor"/>
+                                </svg>
+                                <span class="sr-only">Instagram</span>
+                            </a>
+                            <a href="#" class="footer-min-social-link" aria-label="Twitter">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                                    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1a10.66 10.66 0 01-9-4.53s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" fill="currentColor"/>
+                                </svg>
+                                <span class="sr-only">Twitter</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-min-bottom">
+                    <p class="footer-min-copy">&copy; 2025 FortuneMarq Media. All Rights Reserved.</p>
+                    <div class="footer-min-legal">
+                        <a href="privacy-policy.html" class="footer-min-legal-link">Privacy Policy</a>
+                        <span class="footer-min-divider">/</span>
+                        <a href="terms-of-service.html" class="footer-min-legal-link">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Image Lightbox Modal -->
+    <div class="res-lightbox" id="resLightbox" aria-hidden="true">
+        <div class="res-lightbox-overlay"></div>
+        <div class="res-lightbox-content">
+            <button class="res-lightbox-close" aria-label="Close lightbox">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <img class="res-lightbox-image" src="" alt="">
+            <div class="res-lightbox-title"></div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-indicator" id="scrollIndicator" aria-hidden="true">
+        <button class="scroll-indicator-btn" aria-label="Scroll to top">
+            <svg class="scroll-indicator-circle" viewBox="0 0 100 100">
+                <circle class="scroll-indicator-bg" cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="2" opacity="0.2"/>
+                <circle class="scroll-indicator-progress" cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="283"/>
+            </svg>
+            <div class="scroll-indicator-content">
+                <span class="scroll-indicator-label">SCROLL</span>
+                <span class="scroll-indicator-percent">0</span>
+            </div>
+        </button>
+    </div>
+</body>
+</html>
